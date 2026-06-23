@@ -120,6 +120,13 @@ body {
     padding: 20px;
     display: flex;
     flex-direction: column;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-radius: 25px !important;
 }
 
 .logo {
@@ -160,9 +167,17 @@ body {
     box-shadow: 0 0 10px #F38709;
 }
 
+.card-aws:hover {
+    box-shadow: 0 0 20px #F38709;
+}
+
 .card-azure {
     border-radius: 40px 40px 40px 20px;
     box-shadow: 0 0 10px #0078D4;
+}
+
+.card-azure:hover {
+    box-shadow: 0 0 20px #0078D4;
 }
 
 .card-fabric {
@@ -170,9 +185,17 @@ body {
     box-shadow: 0 0 10px #7CE9AF;
 }
 
+.card-fabric:hover {
+    box-shadow: 0 0 20px #7CE9AF;
+}
+
 .card-databricks {
     border-radius: 20px 40px 40px 40px;
     box-shadow: 0 0 10px #FF3622;
+}
+
+.card-databricks:hover {
+    box-shadow: 0 0 20px #FF3622;
 }
 
 
